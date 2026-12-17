@@ -165,7 +165,7 @@ public class TestConfigManager {
 				.option(ButtonOption.createBuilder()
 						.name(Component.literal("Play Sound").withColor(CommonColors.SOFT_YELLOW))
 						.prompt(Component.literal("Click"))
-						.action(_ -> Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.AMETHYST_BLOCK_STEP, 1f, 1f)))
+						.action(_ -> Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.AMETHYST_BLOCK.stepSound().get(), 1f, 1f)))
 						.build())
 				.option(ButtonOption.createBuilder()
 						.name(Component.literal("Disabled Button"))
